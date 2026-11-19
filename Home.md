@@ -1,3 +1,5 @@
+## AI SEO Advisor
+
 Check pages for issues such as missing descriptions, weak heading structure, and images without alt text. Editors can also request AI suggestions and review their saved reports.
 
 ## Requirements
